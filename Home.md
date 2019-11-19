@@ -12,7 +12,7 @@ Along with an introduction to the related political theory and media studies, st
 ***
 
 ## Draft Schedule
-*Subject to minor modification and clarification of language. Readings/videos refer to the complete text/video except when indicated otherwise.
+*Subject to minor modification and clarification of language. Readings/videos refer to the complete text/video except when indicated otherwise.*
 
 #### [Week 1 Introduction: The question concerning technology and the history of techno-critical thinking]
 #### [Week 2 The current debate: The Public and the Private]
