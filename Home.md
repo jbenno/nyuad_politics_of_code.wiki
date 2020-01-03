@@ -14,18 +14,19 @@ Along with an introduction to the related political theory and media studies, st
 ## Draft Schedule
 *Subject to minor modification and clarification of language. Readings/videos refer to the complete text/video except when indicated otherwise.*
 
-#### [Week 1 Introduction: The question concerning technology and the history of techno-critical thinking]
-#### [Week 2 The current debate: The Public and the Private]
-#### [Week 3 Software Biases]
-#### [Week 4 Modeling Society]
-#### [Week 5 Big Data: Streetfighting data science]
-#### [Week 6 Popular Organization]
-#### [Week 7 Publics (and midterm project)]
-#### [Week 8 Social Networks]
-#### [Week 9 AI: Modelling the consciousness of social animals]
-#### [Week 10 Labor, ownership and property]
-#### [Week 11 Blockchain, Crypto-economics and crypto-politics]
-#### [Week 12 Future politics: Platform cooperativism, proxy voting, and more]
-#### [Week 13 From McLuhan to Lacan: The future of self, mind, and body post internet]
-#### [Week 14 Final Presentations]
+#### [Introduction](https://github.com/jbenno/nyuad_politics_of_code/wiki/01)
+#### [Public and Private](https://github.com/jbenno/nyuad_politics_of_code/wiki/02)
+#### [Global and Local](https://github.com/jbenno/nyuad_politics_of_code/wiki/03)
+#### [Biases](https://github.com/jbenno/nyuad_politics_of_code/wiki/04)
+#### [Modeling Society](https://github.com/jbenno/nyuad_politics_of_code/wiki/05)
+#### [Big Data: Streetfighting data science](https://github.com/jbenno/nyuad_politics_of_code/wiki/06)
+#### [Popular Organization](https://github.com/jbenno/nyuad_politics_of_code/wiki/07)
+#### [Publics](https://github.com/jbenno/nyuad_politics_of_code/wiki/08)
+#### [Social Networks](https://github.com/jbenno/nyuad_politics_of_code/wiki/09)
+#### [AI](https://github.com/jbenno/nyuad_politics_of_code/wiki/10)
+#### [Labor, ownership and property](https://github.com/jbenno/nyuad_politics_of_code/wiki/11)
+#### [Blockchain, Crypto-economics and crypto-politics](https://github.com/jbenno/nyuad_politics_of_code/wiki/12)
+#### [Future politics: Platform cooperativism, proxy voting, and more](https://github.com/jbenno/nyuad_politics_of_code/wiki/13)
+#### [From McLuhan to Lacan: The future of self, mind, and body post internet](https://github.com/jbenno/nyuad_politics_of_code/wiki/14)
+#### [Final Project](https://github.com/jbenno/nyuad_politics_of_code/wiki/Final_Project)
 
