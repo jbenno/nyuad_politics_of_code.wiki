@@ -1,5 +1,6 @@
 ### Course Info and Materials
 [Home](https://github.com/jbenno/nyuad_politics_of_code/wiki)  
+[Additional Information](https://github.com/jbenno/nyuad_politics_of_code/wiki/Additional-Information)  
 [Material](https://github.com/jbenno/nyuad_politics_of_code/wiki/Material) 
 
 ### Teaching
