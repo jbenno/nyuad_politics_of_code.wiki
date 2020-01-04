@@ -2,6 +2,8 @@
 ### NYU Abu Dhabi, Interactive Media
 ### Spring 2020, IM-UH 3310
 #### Joerg Blumtritt
+[Additional information on assignments, grading, administrative matters]
+
 *Deconstructing the design and implementation of software as a political medium and re-building functional alternatives.*
 
 Code is political, as means of political processes and activism, as well as inherently by the ethical choices often hidden in the black box of *The Algorithm*.
