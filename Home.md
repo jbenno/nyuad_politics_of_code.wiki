@@ -2,7 +2,7 @@
 ### NYU Abu Dhabi, Interactive Media
 ### Spring 2020, IM-UH 3310
 #### Joerg Blumtritt
-[Additional information on assignments, grading, administrative matters]
+[Additional information on assignments, grading, administrative matters](https://github.com/jbenno/nyuad_politics_of_code/wiki/Additional-Information)
 
 *Deconstructing the design and implementation of software as a political medium and re-building functional alternatives.*
 
