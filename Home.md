@@ -11,7 +11,7 @@ Along with an introduction to the related political theory and media studies, st
 
 ***
 
-## Draft Schedule
+## Schedule
 *Subject to minor modification and clarification of language. Readings/videos refer to the complete text/video except when indicated otherwise.*
 
 #### [Introduction](https://github.com/jbenno/nyuad_politics_of_code/wiki/01)
