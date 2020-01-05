@@ -20,7 +20,7 @@ Along with an introduction to the related political theory and media studies, st
 #### [The Politics of Artefacts](https://github.com/jbenno/nyuad_politics_of_code/wiki/02)
 #### [Public and Private](https://github.com/jbenno/nyuad_politics_of_code/wiki/03)
 #### [Surveillance and Control](https://github.com/jbenno/nyuad_politics_of_code/wiki/04)
-#### [Social Networks](https://github.com/jbenno/nyuad_politics_of_code/wiki/05)
+#### [Social Media](https://github.com/jbenno/nyuad_politics_of_code/wiki/05)
 #### [Big Data](https://github.com/jbenno/nyuad_politics_of_code/wiki/06)
 #### [Global and Local](https://github.com/jbenno/nyuad_politics_of_code/wiki/07)
 #### [Labor, Authorship, Property](https://github.com/jbenno/nyuad_politics_of_code/wiki/08)
