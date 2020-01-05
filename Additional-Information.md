@@ -5,12 +5,12 @@
 #### Instructor: Joerg Blumtritt
 #### Course Number: IM-UH 3310
 
-Credit Hours: 4
-Prerequisites: IM-UH 1010, IM-UH 2310, CS-UH 1001 or ENGR-UH 1000
-Time: Tues. 14:40 - 15:55, Thurs. 13:15 - 15:55
-Classroom: IM Lab C3-029
-Office Hours: Wednesdays by appointment
-Office: C3 163
+Credit Hours: 4  
+Prerequisites: IM-UH 1010, IM-UH 2310, CS-UH 1001 or ENGR-UH 1000  
+Time: Tues. 14:40 - 15:55, Thurs. 13:15 - 15:55  
+Classroom: IM Lab C3-029  
+Office Hours: Wednesdays by appointment  
+Office: C3 163  
 
 ## Teaching and Learning Methodologies
 
