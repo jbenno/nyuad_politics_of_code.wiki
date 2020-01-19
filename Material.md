@@ -1,1 +1,6 @@
-https://developer.twitter.com/en/use-cases/academic-researchers
+https://developer.twitter.com/en/use-cases/academic-researchers  
+https://mailchi.mp/iotpodcast/stacey-on-iot-ces-madness?e=10392a4747  
+
+
+“It’s Time to Push Tech Forward, and Rebuild What It Broke.” Wired. Accessed January 19, 2020. https://www.wired.com/story/wired25-work-together-fix-mess-we-made/.  
+“Michael Connor’s Decade in (the End of) Internet.” Rhizome. Accessed January 19, 2020. http://rhizome.org/editorial/2020/jan/10/michael-connors-decade-in-the-end-of-internet/.
