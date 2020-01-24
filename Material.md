@@ -6,3 +6,5 @@ https://requestmap.herokuapp.com/
 
 “It’s Time to Push Tech Forward, and Rebuild What It Broke.” Wired. Accessed January 19, 2020. https://www.wired.com/story/wired25-work-together-fix-mess-we-made/.  
 “Michael Connor’s Decade in (the End of) Internet.” Rhizome. Accessed January 19, 2020. http://rhizome.org/editorial/2020/jan/10/michael-connors-decade-in-the-end-of-internet/.
+
+Postel, J. “DoD Standard Transmission Control Protocol,” January 1980. https://tools.ietf.org/html/rfc761#section-2.10.
