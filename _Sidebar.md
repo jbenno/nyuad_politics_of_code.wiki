@@ -2,7 +2,8 @@
 [Home](https://github.com/jbenno/nyuad_politics_of_code/wiki)  
 [Additional Information](https://github.com/jbenno/nyuad_politics_of_code/wiki/Additional-Information)  
 [Guidelines](https://github.com/jbenno/nyuad_politics_of_code/wiki/Guidelines)  
-[Material](https://github.com/jbenno/nyuad_politics_of_code/wiki/Material) 
+[Bibliography](https://github.com/jbenno/nyuad_politics_of_code/wiki/Bibliography)  
+[Material](https://github.com/jbenno/nyuad_politics_of_code/wiki/Material)  
 
 ## Contact and other Info
 ### Teaching
