@@ -54,6 +54,7 @@
 * Marcus, Gary. “An Epidemic of AI Misinformation.” The Gradient, November 30, 2019. https://thegradient.pub/an-epidemic-of-ai-misinformation/.
 * Maret, Emilie. “Don’t Freak Out, The Fundraising Bible Is Here.” Medium, January 31, 2019. https://salon.thefamily.co/dont-freak-out-the-fundraising-bible-is-here-156a059fe824.
 * Mateescu, Alexandra, and Aiha Nguyen. “Explainer: Workplace Monitoring & Surveillance.” Data & Society (blog), 2019. https://datasociety.net/output/explainer-workplace-monitoring-surveillance/.
+* Mattern, Shannon. “Post-It Note City.” Places Journal, February 11, 2020. https://placesjournal.org/article/post-it-note-city/.
 * Matthew. Fuller. Evil Media. UPCC Book Collections on Project MUSE. Cambridge, Massachusetts, Cambridge, Mass.: The MIT Press, MIT Press, 2012. http://proxy.library.nyu.edu/login?url=https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=3339484.
 * Meeker, Mary. “Digital Publishing Trends: Mary Meeker’s 2018 Report.” What’s New in Publishing | Digital Publishing News, June 1, 2018. https://whatsnewinpublishing.com/key-insights-for-publishers-from-mary-meekers-internet-trends-2018-report/.
 * ———. “Internet Trends 2019.” Code, June 11, 2019. https://www.bondcap.com.
