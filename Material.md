@@ -3,6 +3,8 @@
 https://developer.twitter.com/en/use-cases/academic-researchers  
 https://mailchi.mp/iotpodcast/stacey-on-iot-ces-madness?e=10392a4747  
 
+Facebook advertising: https://www.facebook.com/business/help/885674161555708?id=842420845959022
+
 http://requestmap.webperf.tools/ and  
 https://requestmap.herokuapp.com/
 
