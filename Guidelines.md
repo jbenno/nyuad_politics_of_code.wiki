@@ -1,4 +1,12 @@
 ## Critical Work and Documentation
+### Assignments
+- The week by week assignments as well as signed talks and presentations can be found in this spreadsheet: https://docs.google.com/spreadsheets/d/1StQtCHebt9N1iYmgUWk6Biaq2L8wvsXgRbSctaSprfc/edit?usp=sharing
+- Please send me your writing or other materials via email. Links are fine, too.
+- It helps if you put [Politics of Code] in front of the email subject.
+
+### Notes
+- Make notes in a sharable doc like Google Doc or on you blog/Wordpress site
+
 ### Papers
 The standard writing requirement for all core courses is to write papers of formal, polished writing.
 
