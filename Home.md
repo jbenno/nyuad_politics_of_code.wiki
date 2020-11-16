@@ -1,6 +1,6 @@
 # Politics of Code
 ### NYU Abu Dhabi, Interactive Media
-### Spring 2020, IM-UH 3310
+### Spring 2021, IM-UH 3310
 #### Joerg Blumtritt
 [Additional information on assignments, grading, administrative matters](https://github.com/jbenno/nyuad_politics_of_code/wiki/Additional-Information)
 
