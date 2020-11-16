@@ -1,1 +1,1 @@
-[Click here for Course Homepage](/README.md)
+[Click here for Course Homepage](https://github.com/jbenno/nyuad_politics_of_code)
